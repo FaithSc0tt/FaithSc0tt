@@ -15,13 +15,13 @@
 
 ### ✦ About
 
-A Solution Architect on a technology graduate scheme, with a background that has nothing to do with computers — I studied English literature at university.
+On a technology graduate scheme, with a background that has nothing to do with computers — I studied English literature at university.
 
 🥀 Now teaching myself full stack development and data engineering, one broken build at a time.
 
 🕯️ Currently working on a low-poly 3D rendering side quest
 
-🩸 **Fun Fact** · I went from analysing Victorian novels to debugging Python in under two years, and honestly the syntax errors are less forgiving than my old university tutors.
+🩸 **Fun Fact** · 404 - No Code Found
 
 ---
 
