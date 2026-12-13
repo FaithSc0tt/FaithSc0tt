@@ -17,16 +17,16 @@
 
 A Solution Architect on a technology graduate scheme, with a background that has nothing to do with computers — I studied English literature at university.
 
-🥀 Now teaching myself full stack development and data science, one broken build at a time.
+🥀 Now teaching myself full stack development and data engineering, one broken build at a time.
 
-🕯️ Currently working on a top secret side project that I'm not ready to show yet 🤫
+🕯️ Currently working on a low-poly 3D rendering side quest
 
 🩸 **Fun Fact** · I went from analysing Victorian novels to debugging Python in under two years, and honestly the syntax errors are less forgiving than my old university tutors.
 
 ---
 
 - ⚰️ **Location** · Scotland
-- 🌙 **Experience** · 1 Year of Solution Architecture & 23 Years of Side-Questing
+- 🌙 **Experience** · 23 Years of Side-Questing
 - 🎓 **Education** · University of Edinburgh
 - ⟳ **Learning** · Full-stack Development & Data Science
 
@@ -34,7 +34,7 @@ A Solution Architect on a technology graduate scheme, with a background that has
 
 ### ✦ Featured Projects
 
-- **Scriptworm** — super secret side project 🤫
+- **undecided** — I will get round to this eventually 🤫
 
 ---
 
@@ -47,10 +47,6 @@ A Solution Architect on a technology graduate scheme, with a background that has
 **Frontend**
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="Frontend"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,supabase,redis&theme=dark" alt="Backend & Databases"/>
 
 ---
 
